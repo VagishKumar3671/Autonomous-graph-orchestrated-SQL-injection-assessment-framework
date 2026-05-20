@@ -1,0 +1,16 @@
+services:
+  juice-shop:
+    image: bkimminich/juice-shop
+    container_name: juice-shop
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: dvwa
+    platform: linux/amd64
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    environment:
+      - MYSQL_PASSWORD=p@ssw0rd

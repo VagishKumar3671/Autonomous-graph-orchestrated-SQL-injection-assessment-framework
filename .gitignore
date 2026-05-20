@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+
+reports/*
+artifacts/*
+
+!.gitkeep
+
+venv/
+.venv/
+
+*.log
