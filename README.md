@@ -1,4 +1,4 @@
-# Astra SQLi Agent
+# SQLi Agent
 
 **Autonomous graph-orchestrated SQL injection assessment framework — integrating authenticated discovery, multi-tool validation, confidence scoring, and structured reporting.**
 
